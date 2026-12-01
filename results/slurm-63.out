@@ -1,0 +1,268 @@
+60b5058e2970660967baf06524b7879185e34dc5e3069954f4815d9b26798f09
+99251a08a6f5ca2760a5f63a28bedb5e87cefdbf3cffe6ca62ae472ef3cb008b
+7bfda0f1b0bab3c06226128a644d6bc8d7bb0d6140067a8c9bae6e9fc4859c6e
+edge cpu.max=100000 100000 memory.max=1073741824
+edge2 cpu.max=200000 100000 memory.max=2147483648
+netem: rtt=50ms bw=unlimited (edges edge edge2: netem delay 25.0ms limit 10000 | cloud: netem delay 25.0ms limit 10000)
+rtt min/avg/max/mdev = 50.119/50.124/50.129/0.004 ms
+rtt min/avg/max/mdev = 50.129/66.850/100.278/23.636 ms
+netem cleared
+CPU and memory limits verified.
+== C30 hybrid rtt=50 bw=unlimited prec=float32 profile=small(edge) reps=5
+netem: rtt=50ms bw=unlimited (edges edge edge2: netem delay 25.0ms limit 10000 | cloud: netem delay 25.0ms limit 10000)
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1794591553.136153      20 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1794591553.136349      20 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+I0000 00:00:1794591553.167661      20 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX512_FP16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1794591554.008730      20 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1794591554.008955      20 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+Engine 74: true=126.0, pred=106.77, total=168.76 ms
+Engine 75: true=113.0, pred=119.66, total=175.77 ms
+Engine 76: true=10.0, pred=10.77, total=173.78 ms
+Engine 77: true=34.0, pred=30.61, total=175.79 ms
+Engine 78: true=107.0, pred=127.55, total=167.89 ms
+Engine 79: true=63.0, pred=79.09, total=175.74 ms
+Engine 80: true=90.0, pred=98.23, total=168.84 ms
+Engine 81: true=8.0, pred=10.33, total=172.67 ms
+Engine 82: true=9.0, pred=14.60, total=171.84 ms
+Engine 83: true=137.0, pred=128.59, total=171.81 ms
+Engine 84: true=58.0, pred=71.10, total=168.89 ms
+Engine 85: true=118.0, pred=126.21, total=172.73 ms
+Engine 86: true=89.0, pred=122.97, total=170.79 ms
+Engine 87: true=116.0, pred=105.28, total=168.79 ms
+Engine 88: true=115.0, pred=120.32, total=168.79 ms
+Engine 89: true=136.0, pred=118.06, total=168.83 ms
+Engine 90: true=28.0, pred=34.42, total=167.83 ms
+Engine 91: true=38.0, pred=23.50, total=167.77 ms
+Engine 92: true=20.0, pred=29.49, total=168.83 ms
+Engine 93: true=85.0, pred=53.72, total=168.84 ms
+Engine 94: true=55.0, pred=67.93, total=168.75 ms
+Engine 95: true=128.0, pred=110.17, total=168.81 ms
+Engine 96: true=137.0, pred=105.49, total=169.82 ms
+Engine 97: true=82.0, pred=96.28, total=168.83 ms
+Engine 98: true=59.0, pred=77.34, total=168.79 ms
+Engine 99: true=117.0, pred=119.34, total=168.79 ms
+Engine 100: true=20.0, pred=20.33, total=167.81 ms
+Results saved to /app/results/runs.csv
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1794591562.234264      46 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1794591562.234463      46 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+I0000 00:00:1794591562.266251      46 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX512_FP16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1794591562.961140      46 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1794591562.961362      46 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+Engine 1: true=112.0, pred=122.58, total=172.79 ms
+Engine 2: true=98.0, pred=125.08, total=172.77 ms
+Engine 3: true=69.0, pred=58.41, total=175.75 ms
+Engine 4: true=82.0, pred=79.90, total=168.80 ms
+Engine 5: true=91.0, pred=83.14, total=171.83 ms
+Engine 6: true=93.0, pred=115.43, total=169.78 ms
+Engine 7: true=91.0, pred=110.31, total=168.83 ms
+Engine 8: true=95.0, pred=78.54, total=168.80 ms
+Engine 9: true=111.0, pred=124.78, total=169.80 ms
+Engine 10: true=96.0, pred=96.07, total=168.84 ms
+Engine 11: true=97.0, pred=86.75, total=168.81 ms
+Engine 12: true=124.0, pred=109.42, total=170.83 ms
+Engine 13: true=95.0, pred=77.55, total=168.75 ms
+Engine 14: true=107.0, pred=116.06, total=169.81 ms
+Engine 15: true=83.0, pred=97.84, total=168.81 ms
+Engine 16: true=84.0, pred=99.19, total=169.75 ms
+Engine 17: true=50.0, pred=54.75, total=168.87 ms
+Engine 18: true=28.0, pred=28.12, total=168.80 ms
+Engine 19: true=87.0, pred=118.52, total=168.81 ms
+Engine 20: true=16.0, pred=23.25, total=171.82 ms
+Engine 21: true=57.0, pred=74.43, total=169.78 ms
+Engine 22: true=111.0, pred=125.78, total=171.83 ms
+Engine 23: true=113.0, pred=126.34, total=171.97 ms
+Engine 24: true=20.0, pred=22.24, total=171.63 ms
+Engine 25: true=145.0, pred=117.06, total=169.82 ms
+Engine 26: true=119.0, pred=110.99, total=169.80 ms
+Engine 27: true=66.0, pred=89.41, total=169.85 ms
+Engine 28: true=97.0, pred=120.17, total=168.77 ms
+Engine 29: true=90.0, pred=97.67, total=168.80 ms
+Engine 30: true=115.0, pred=109.76, total=172.81 ms
+Engine 31: true=8.0, pred=12.84, total=170.79 ms
+Engine 32: true=48.0, pred=52.14, total=168.84 ms
+Engine 33: true=106.0, pred=119.97, total=169.77 ms
+Engine 34: true=7.0, pred=9.01, total=169.81 ms
+Engine 35: true=11.0, pred=15.81, total=169.82 ms
+Engine 36: true=19.0, pred=29.77, total=167.81 ms
+Engine 37: true=21.0, pred=23.10, total=168.85 ms
+Engine 38: true=50.0, pred=57.98, total=167.74 ms
+Engine 39: true=142.0, pred=123.65, total=168.80 ms
+Engine 40: true=28.0, pred=37.96, total=167.90 ms
+Engine 41: true=18.0, pred=23.41, total=167.74 ms
+Engine 42: true=10.0, pred=11.97, total=167.82 ms
+Engine 43: true=59.0, pred=56.06, total=167.81 ms
+Engine 44: true=109.0, pred=119.55, total=168.88 ms
+Engine 45: true=114.0, pred=96.51, total=167.74 ms
+Engine 46: true=47.0, pred=42.67, total=167.79 ms
+Engine 47: true=135.0, pred=114.68, total=167.81 ms
+Engine 48: true=92.0, pred=106.33, total=167.83 ms
+Engine 49: true=21.0, pred=23.19, total=170.81 ms
+Engine 50: true=79.0, pred=84.79, total=174.80 ms
+Engine 51: true=114.0, pred=118.99, total=171.82 ms
+Engine 52: true=29.0, pred=33.53, total=169.97 ms
+Engine 53: true=26.0, pred=28.63, total=169.64 ms
+Engine 54: true=97.0, pred=119.21, total=168.82 ms
+Engine 55: true=137.0, pred=124.66, total=169.83 ms
+Engine 56: true=15.0, pred=17.02, total=169.77 ms
+Engine 57: true=103.0, pred=99.20, total=169.84 ms
+Engine 58: true=37.0, pred=52.98, total=171.76 ms
+Engine 59: true=114.0, pred=112.83, total=168.81 ms
+Engine 60: true=100.0, pred=118.82, total=169.83 ms
+Engine 61: true=21.0, pred=19.88, total=168.81 ms
+Engine 62: true=54.0, pred=39.96, total=172.77 ms
+Engine 63: true=72.0, pred=85.11, total=169.81 ms
+Engine 64: true=28.0, pred=25.34, total=169.85 ms
+Engine 65: true=128.0, pred=123.49, total=168.80 ms
+Engine 66: true=14.0, pred=21.58, total=169.78 ms
+Engine 67: true=77.0, pred=126.73, total=172.83 ms
+Engine 68: true=8.0, pred=13.88, total=171.90 ms
+Engine 69: true=121.0, pred=122.05, total=176.79 ms
+Engine 70: true=94.0, pred=94.35, total=179.78 ms
+Engine 71: true=118.0, pred=110.86, total=175.75 ms
+Engine 72: true=50.0, pred=60.53, total=174.80 ms
+Engine 73: true=131.0, pred=115.44, total=174.79 ms
+Engine 74: true=126.0, pred=106.77, total=174.80 ms
+Engine 75: true=113.0, pred=119.66, total=174.78 ms
+Engine 76: true=10.0, pred=10.77, total=174.91 ms
+Engine 77: true=34.0, pred=30.61, total=173.67 ms
+Engine 78: true=107.0, pred=127.55, total=175.77 ms
+Engine 79: true=63.0, pred=79.09, total=174.80 ms
+Engine 80: true=90.0, pred=98.23, total=175.79 ms
+Engine 81: true=8.0, pred=10.33, total=174.76 ms
+Engine 82: true=9.0, pred=14.60, total=173.79 ms
+Engine 83: true=137.0, pred=128.59, total=175.73 ms
+Engine 84: true=58.0, pred=71.10, total=175.83 ms
+Engine 85: true=118.0, pred=126.21, total=174.79 ms
+Engine 86: true=89.0, pred=122.97, total=177.78 ms
+Engine 87: true=116.0, pred=105.28, total=175.79 ms
+Engine 88: true=115.0, pred=120.32, total=175.77 ms
+Engine 89: true=136.0, pred=118.06, total=177.80 ms
+Engine 90: true=28.0, pred=34.42, total=174.77 ms
+Engine 91: true=38.0, pred=23.50, total=179.92 ms
+Engine 92: true=20.0, pred=29.49, total=175.70 ms
+Engine 93: true=85.0, pred=53.72, total=174.83 ms
+Engine 94: true=55.0, pred=67.93, total=175.66 ms
+Engine 95: true=128.0, pred=110.17, total=173.76 ms
+Engine 96: true=137.0, pred=105.49, total=175.82 ms
+Engine 97: true=82.0, pred=96.28, total=173.79 ms
+Engine 98: true=59.0, pred=77.34, total=174.88 ms
+Engine 99: true=117.0, pred=119.34, total=175.66 ms
+Engine 100: true=20.0, pred=20.33, total=177.80 ms
+Results saved to /app/results/runs.csv
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1794591584.421808      70 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1794591584.422082      70 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+I0000 00:00:1794591584.460737      70 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX512_FP16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1794591585.351439      70 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1794591585.351765      70 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+Engine 1: true=112.0, pred=122.58, total=171.75 ms
+Engine 2: true=98.0, pred=125.08, total=168.83 ms
+Engine 3: true=69.0, pred=58.41, total=169.73 ms
+Engine 4: true=82.0, pred=79.90, total=169.83 ms
+Engine 5: true=91.0, pred=83.14, total=170.78 ms
+Engine 6: true=93.0, pred=115.43, total=168.83 ms
+Engine 7: true=91.0, pred=110.31, total=169.88 ms
+Engine 8: true=95.0, pred=78.54, total=168.68 ms
+Engine 9: true=111.0, pred=124.78, total=170.83 ms
+Engine 10: true=96.0, pred=96.07, total=168.83 ms
+Engine 11: true=97.0, pred=86.75, total=171.76 ms
+Engine 12: true=124.0, pred=109.42, total=172.81 ms
+Engine 13: true=95.0, pred=77.55, total=171.77 ms
+Engine 14: true=107.0, pred=116.06, total=169.87 ms
+Engine 15: true=83.0, pred=97.84, total=168.80 ms
+Engine 16: true=84.0, pred=99.19, total=169.80 ms
+Engine 17: true=50.0, pred=54.75, total=168.85 ms
+Engine 18: true=28.0, pred=28.12, total=171.77 ms
+Engine 19: true=87.0, pred=118.52, total=170.81 ms
+Engine 20: true=16.0, pred=23.25, total=169.79 ms
+Engine 21: true=57.0, pred=74.43, total=171.84 ms
+Engine 22: true=111.0, pred=125.78, total=171.82 ms
+Engine 23: true=113.0, pred=126.34, total=169.78 ms
+Engine 24: true=20.0, pred=22.24, total=171.81 ms
+Engine 25: true=145.0, pred=117.06, total=168.84 ms
+Engine 26: true=119.0, pred=110.99, total=172.80 ms
+Engine 27: true=66.0, pred=89.41, total=172.75 ms
+Engine 28: true=97.0, pred=120.17, total=171.86 ms
+Engine 29: true=90.0, pred=97.67, total=170.75 ms
+Engine 30: true=115.0, pred=109.76, total=168.86 ms
+Engine 31: true=8.0, pred=12.84, total=168.77 ms
+Engine 32: true=48.0, pred=52.14, total=173.88 ms
+Engine 33: true=106.0, pred=119.97, total=178.80 ms
+Engine 34: true=7.0, pred=9.01, total=173.77 ms
+Engine 35: true=11.0, pred=15.81, total=176.80 ms
+Engine 36: true=19.0, pred=29.77, total=180.78 ms
+Engine 37: true=21.0, pred=23.10, total=175.77 ms
+Engine 38: true=50.0, pred=57.98, total=175.82 ms
+Engine 39: true=142.0, pred=123.65, total=178.77 ms
+Engine 40: true=28.0, pred=37.96, total=175.78 ms
+Engine 41: true=18.0, pred=23.41, total=179.74 ms
+Engine 42: true=10.0, pred=11.97, total=178.80 ms
+Engine 43: true=59.0, pred=56.06, total=174.88 ms
+Engine 44: true=109.0, pred=119.55, total=178.72 ms
+Engine 45: true=114.0, pred=96.51, total=176.80 ms
+Engine 46: true=47.0, pred=42.67, total=173.77 ms
+Engine 47: true=135.0, pred=114.68, total=177.78 ms
+Engine 48: true=92.0, pred=106.33, total=181.78 ms
+Engine 49: true=21.0, pred=23.19, total=175.78 ms
+Engine 50: true=79.0, pred=84.79, total=174.75 ms
+Engine 51: true=114.0, pred=118.99, total=178.82 ms
+Engine 52: true=29.0, pred=33.53, total=180.78 ms
+Engine 53: true=26.0, pred=28.63, total=174.79 ms
+Engine 54: true=97.0, pred=119.21, total=180.75 ms
+Engine 55: true=137.0, pred=124.66, total=177.80 ms
+Engine 56: true=15.0, pred=17.02, total=174.75 ms
+Engine 57: true=103.0, pred=99.20, total=173.80 ms
+Engine 58: true=37.0, pred=52.98, total=177.78 ms
+Engine 59: true=114.0, pred=112.83, total=173.78 ms
+Engine 60: true=100.0, pred=118.82, total=179.81 ms
+Engine 61: true=21.0, pred=19.88, total=176.75 ms
+Engine 62: true=54.0, pred=39.96, total=179.93 ms
+Engine 63: true=72.0, pred=85.11, total=174.72 ms
+Engine 64: true=28.0, pred=25.34, total=178.78 ms
+Engine 65: true=128.0, pred=123.49, total=178.76 ms
+Engine 66: true=14.0, pred=21.58, total=176.80 ms
+Engine 67: true=77.0, pred=126.73, total=176.80 ms
+Engine 68: true=8.0, pred=13.88, total=182.78 ms
+Engine 69: true=121.0, pred=122.05, total=176.75 ms
+Engine 70: true=94.0, pred=94.35, total=175.80 ms
+Engine 71: true=118.0, pred=110.86, total=173.81 ms
+Engine 72: true=50.0, pred=60.53, total=180.76 ms
+Engine 73: true=131.0, pred=115.44, total=177.82 ms
+Engine 74: true=126.0, pred=106.77, total=175.74 ms
+Engine 75: true=113.0, pred=119.66, total=178.78 ms
+Engine 76: true=10.0, pred=10.77, total=177.83 ms
+Engine 77: true=34.0, pred=30.61, total=174.78 ms
+Engine 78: true=107.0, pred=127.55, total=174.80 ms
+Engine 79: true=63.0, pred=79.09, total=178.78 ms
+Engine 80: true=90.0, pred=98.23, total=176.74 ms
+Engine 81: true=8.0, pred=10.33, total=177.91 ms
+Engine 82: true=9.0, pred=14.60, total=176.68 ms
+Engine 83: true=137.0, pred=128.59, total=173.76 ms
+Engine 84: true=58.0, pred=71.10, total=175.84 ms
+Engine 85: true=118.0, pred=126.21, total=182.80 ms
+Engine 86: true=89.0, pred=122.97, total=173.71 ms
+Engine 87: true=116.0, pred=105.28, total=179.79 ms
+Engine 88: true=115.0, pred=120.32, total=174.78 ms
+Engine 89: true=136.0, pred=118.06, total=179.81 ms
+Engine 90: true=28.0, pred=34.42, total=176.79 ms
+Engine 91: true=38.0, pred=23.50, total=174.78 ms
+Engine 92: true=20.0, pred=29.49, total=176.78 ms
+Engine 93: true=85.0, pred=53.72, total=175.86 ms
+Engine 94: true=55.0, pred=67.93, total=175.72 ms
+Engine 95: true=128.0, pred=110.17, total=175.79 ms
+Engine 96: true=137.0, pred=105.49, total=174.80 ms
+Engine 97: true=82.0, pred=96.28, total=179.73 ms
+Engine 98: true=59.0, pred=77.34, total=173.79 ms
+Engine 99: true=117.0, pred=119.34, total=177.79 ms
+Engine 100: true=20.0, pred=20.33, total=178.78 ms
+Results saved to /app/results/runs.csv
+netem cleared
+sweep 20261113T173910Z_full complete. Commit: results/runs.csv results/rep_probe.csv results/meta_20261113T173910Z_full.txt results/netem_log_20261113T173910Z_full.txt ; then git tag

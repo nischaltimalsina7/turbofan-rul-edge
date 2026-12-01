@@ -1,0 +1,44 @@
+40e7e107dcb602b579c70ff5ed06727d1794b6e52f010bebf4dc679128aac7eb
+07a6e40e8cd6f4ed62e937646aa33adffc5675d160a79440f37bd34a3f99cbc9
+dcb71bd3fddead4edd98e9453a2834ea42cdac2209d6bbf4d828d9f6adf4a5e4
+cat: /sys/fs/cgroup/cpu.max: No such file or directory
+edge cpu.max= memory.max=1073741824
+cat: /sys/fs/cgroup/cpu.max: No such file or directory
+edge2 cpu.max= memory.max=2147483648
+netem: rtt=50ms bw=unlimited (edges edge edge2: netem delay 25.0ms limit 10000 | cloud: netem delay 25.0ms limit 10000)
+rtt min/avg/max/mdev = 50.115/50.133/50.149/0.013 ms
+rtt min/avg/max/mdev = 50.139/66.837/100.222/23.606 ms
+netem cleared
+== C35 hybrid rtt=50 bw=1mbit prec=float16 profile=small(edge) reps=1
+netem: rtt=50ms bw=1mbit (edges edge edge2: netem delay 25.0ms limit 10000 rate 1mbit | cloud: netem delay 25.0ms limit 10000)
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1793228729.605097      18 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1793228729.605292      18 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+I0000 00:00:1793228729.637863      18 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX512_FP16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1793228730.499567      18 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1793228730.499788      18 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+Engine 1: true=112.0, pred=122.58, total=230.80 ms
+Engine 2: true=98.0, pred=125.08, total=232.57 ms
+Engine 3: true=69.0, pred=58.44, total=231.72 ms
+Engine 4: true=82.0, pred=79.99, total=231.78 ms
+Engine 5: true=91.0, pred=83.09, total=230.83 ms
+Engine 6: true=93.0, pred=115.43, total=229.74 ms
+Engine 7: true=91.0, pred=110.29, total=230.63 ms
+Engine 8: true=95.0, pred=78.51, total=231.75 ms
+Engine 9: true=111.0, pred=124.78, total=231.77 ms
+Engine 10: true=96.0, pred=96.11, total=231.77 ms
+Engine 11: true=97.0, pred=86.77, total=232.75 ms
+Engine 12: true=124.0, pred=109.43, total=229.75 ms
+Engine 13: true=95.0, pred=77.54, total=229.77 ms
+Engine 14: true=107.0, pred=116.06, total=231.79 ms
+Engine 15: true=83.0, pred=97.83, total=231.71 ms
+Engine 16: true=84.0, pred=99.24, total=232.78 ms
+Engine 17: true=50.0, pred=54.75, total=229.72 ms
+Engine 18: true=28.0, pred=28.11, total=229.81 ms
+Engine 19: true=87.0, pred=118.56, total=229.74 ms
+Engine 20: true=16.0, pred=23.25, total=233.75 ms
+Results saved to /app/results/runs.csv
+netem cleared
+sweep 20261028T230527Z_preflight complete. Commit: results/runs.csv results/rep_probe.csv results/meta_20261028T230527Z_preflight.txt results/netem_log_20261028T230527Z_preflight.txt ; then git tag

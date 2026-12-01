@@ -1,0 +1,11 @@
+f8ab9b24334e6ccfe3dfb952c6aa2d775965a7dd1507a25114b312d26c5ff5f0
+ebc111ed0d3bd26b1407533de07459fd29ad280d79143ad3271b166c3efc8e19
+a3364381100a1b108e12ffc374be8ae1d24f5ae32ba96449894ed0e1f2cf84e7
+cat: /sys/fs/cgroup/cpu.max: No such file or directory
+edge cpu.max= memory.max=1073741824
+cat: /sys/fs/cgroup/cpu.max: No such file or directory
+edge2 cpu.max= memory.max=2147483648
+/var/spool/slurmd/job00047/slurm_script: line 64: net/netem.sh: Permission denied
+src/run_sweep.sh: line 48: EDGE: unbound variable
+== C09 cloud rtt=50 bw=unlimited prec=float32 profile=small(edge) reps=1
+src/run_sweep.sh: line 22: /home/ntima/projects/turbofan-rul-edge/net/netem.sh: Permission denied

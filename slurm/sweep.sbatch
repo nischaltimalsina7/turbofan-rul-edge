@@ -3,7 +3,7 @@
 #SBATCH --partition=compute
 #SBATCH --cpus-per-task=8        # 1 (edge) + 2 (edge2) for the caps, the rest for cloud + podman overhead
 #SBATCH --mem=16G
-#SBATCH --time=04:00:00          # pilot needs minutes; full sweep ~1-1.5 h (see design.md §3a)
+#SBATCH --time=12:00:00          # pilot needs minutes; full sweep ~1-1.5 h (see design.md §3a)
 #SBATCH --output=results/slurm-%j.out
 # No --gres=gpu: the served model runs on CPU in both roles by design.
 #

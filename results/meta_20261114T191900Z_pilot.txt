@@ -1,0 +1,15 @@
+run_id=20261114T191900Z_pilot
+mode=pilot
+host=dripek-Precision-7960-Tower
+table_sha256=ece103b5c23ef353
+git_commit=d3520879ee533c7738890c8703caf9d04de96b3e
+git_dirty=24
+podman=podman version 3.4.4
+image=localhost/edgecloud:dev c80e3c7afb8e362edd570cd8e10a4469f9c76c08c728c8c842f32aeb0b7edbe8
+slurm_job=none cpus=? mem=?
+load_at_start=0.00 0.00 0.00
+edge_cpu_max=n/a
+edge_mem_max=n/a
+edge2_cpu_max=n/a
+edge2_mem_max=n/a
+load_at_end=0.00 0.00 0.00

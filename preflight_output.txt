@@ -1,0 +1,20 @@
+== 0. versions
+podman version 3.4.4
+cgroup v2: yes
+   delegated controllers for your user: memory pids
+== 1. image builds
+PASS  image localhost/edgecloud:dev present
+== 2. rootless network
+PASS  network edgecloud exists
+== 3. resource caps really apply (this is what makes 'edge' an edge)
+   Error: OCI runtime error: the requested cgroup controller `cpu` is not available 
+FAIL  cpu cap not applied -> cpu controller not delegated to user slices. Admin (Ipek) fix: /etc/systemd/system/user@.service.d/delegate.conf with [Service] Delegate=cpu cpuset io memory pids; then systemctl daemon-reload. Rollback: delete the file.
+FAIL  memory cap not applied (same delegation fix)
+FAIL  medium profile caps not applied (same delegation fix)
+== 4. netem works inside a rootless container
+   qdisc netem 8004: root refcnt 33 limit 1000 delay 50ms seed 915747594048860283
+PASS  netem delay accepted
+== 5. two containers resolve each other + injected RTT is visible
+   ping -> rtt min/avg/max/mdev = 50.144/60.196/100.323/20.063 ms
+FAIL  ping avg not ~50 ms -> netem not in the path; check 'tc qdisc show' in both containers
+== done

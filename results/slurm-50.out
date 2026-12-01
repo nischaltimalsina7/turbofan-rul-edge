@@ -1,0 +1,24 @@
+ecf7126849f914d2198d9f0e7ee0869f74df154ed63d197f7a76258e6b9bcf68
+e775dddfed13ffb6117a092cbc3fde2a5c3f699d7481ce6d7eac1a1a7b185362
+7eb7e064dcd8f5bfd3606ba01253f857fa56b0e044786daeffced346edcffce8
+cat: /sys/fs/cgroup/cpu.max: No such file or directory
+edge cpu.max= memory.max=1073741824
+cat: /sys/fs/cgroup/cpu.max: No such file or directory
+edge2 cpu.max= memory.max=2147483648
+netem: rtt=50ms bw=unlimited (edges edge edge2: netem delay 25.0ms limit 10000 | cloud: netem delay 25.0ms limit 10000)
+rtt min/avg/max/mdev = 50.109/50.131/50.148/0.016 ms
+rtt min/avg/max/mdev = 50.137/66.853/100.270/23.628 ms
+netem cleared
+== C01 edge rtt=0 bw=none prec=float32 profile=small(edge) reps=1
+netem cleared
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/app/src/edge_client.py", line 177, in <module>
+    main()
+    ~~~~^^
+  File "/app/src/edge_client.py", line 82, in main
+    raise NotImplementedError(
+        "Edge-only INT8 inference is not implemented yet."
+    )
+NotImplementedError: Edge-only INT8 inference is not implemented yet.

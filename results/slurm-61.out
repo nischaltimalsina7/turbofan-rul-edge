@@ -1,0 +1,118 @@
+129f403acf9184c25c28d80cd993fcd36b9e4db83ffd13c055c3ea34970e89e0
+cd1ae032613dfae050cd230ba8d80409fe9a347f5209806845d31418539f97ce
+82f3f0a660659730a0b7bce23badac87ac86755bc59cd1288ebfdbe26ff3de2c
+edge cpu.max=100000 100000 memory.max=1073741824
+edge2 cpu.max=200000 100000 memory.max=2147483648
+netem: rtt=50ms bw=unlimited (edges edge edge2: netem delay 25.0ms limit 10000 | cloud: netem delay 25.0ms limit 10000)
+rtt min/avg/max/mdev = 50.106/50.129/50.146/0.016 ms
+rtt min/avg/max/mdev = 50.134/66.831/100.224/23.612 ms
+netem cleared
+CPU and memory limits verified.
+== C30 hybrid rtt=50 bw=unlimited prec=float32 profile=small(edge) reps=5
+netem: rtt=50ms bw=unlimited (edges edge edge2: netem delay 25.0ms limit 10000 | cloud: netem delay 25.0ms limit 10000)
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1794591185.270581      20 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1794591185.270796      20 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+I0000 00:00:1794591185.302001      20 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX512_FP16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1794591186.142538      20 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1794591186.142755      20 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+Engine 1: true=112.0, pred=122.58, total=168.84 ms
+Engine 2: true=98.0, pred=125.08, total=168.67 ms
+Engine 3: true=69.0, pred=58.41, total=167.74 ms
+Engine 4: true=82.0, pred=79.90, total=168.88 ms
+Engine 5: true=91.0, pred=83.14, total=168.77 ms
+Engine 6: true=93.0, pred=115.43, total=169.77 ms
+Engine 7: true=91.0, pred=110.31, total=169.80 ms
+Engine 8: true=95.0, pred=78.54, total=168.82 ms
+Engine 9: true=111.0, pred=124.78, total=168.78 ms
+Engine 10: true=96.0, pred=96.07, total=168.89 ms
+Engine 11: true=97.0, pred=86.75, total=171.77 ms
+Engine 12: true=124.0, pred=109.42, total=168.83 ms
+Engine 13: true=95.0, pred=77.55, total=167.74 ms
+Engine 14: true=107.0, pred=116.06, total=167.80 ms
+Engine 15: true=83.0, pred=97.84, total=167.82 ms
+Engine 16: true=84.0, pred=99.19, total=168.84 ms
+Engine 17: true=50.0, pred=54.75, total=171.81 ms
+Engine 18: true=28.0, pred=28.12, total=167.82 ms
+Engine 19: true=87.0, pred=118.52, total=168.81 ms
+Engine 20: true=16.0, pred=23.25, total=168.77 ms
+Engine 21: true=57.0, pred=74.43, total=168.83 ms
+Engine 22: true=111.0, pred=125.78, total=168.80 ms
+Engine 23: true=113.0, pred=126.34, total=168.84 ms
+Engine 24: true=20.0, pred=22.24, total=167.78 ms
+Engine 25: true=145.0, pred=117.06, total=168.81 ms
+Engine 26: true=119.0, pred=110.99, total=167.81 ms
+Engine 27: true=66.0, pred=89.41, total=167.81 ms
+Engine 28: true=97.0, pred=120.17, total=169.81 ms
+Engine 29: true=90.0, pred=97.67, total=168.80 ms
+Engine 30: true=115.0, pred=109.76, total=168.77 ms
+Engine 31: true=8.0, pred=12.84, total=169.82 ms
+Engine 32: true=48.0, pred=52.14, total=168.80 ms
+Engine 33: true=106.0, pred=119.97, total=168.79 ms
+Engine 34: true=7.0, pred=9.01, total=168.82 ms
+Engine 35: true=11.0, pred=15.81, total=167.82 ms
+Engine 36: true=19.0, pred=29.77, total=168.77 ms
+Engine 37: true=21.0, pred=23.10, total=169.81 ms
+Engine 38: true=50.0, pred=57.98, total=168.80 ms
+Engine 39: true=142.0, pred=123.65, total=168.88 ms
+Engine 40: true=28.0, pred=37.96, total=168.76 ms
+Engine 41: true=18.0, pred=23.41, total=168.82 ms
+Engine 42: true=10.0, pred=11.97, total=168.78 ms
+Engine 43: true=59.0, pred=56.06, total=167.82 ms
+Engine 44: true=109.0, pred=119.55, total=168.77 ms
+Engine 45: true=114.0, pred=96.51, total=168.79 ms
+Engine 46: true=47.0, pred=42.67, total=168.82 ms
+Engine 47: true=135.0, pred=114.68, total=168.84 ms
+Engine 48: true=92.0, pred=106.33, total=168.78 ms
+Engine 49: true=21.0, pred=23.19, total=169.84 ms
+Engine 50: true=79.0, pred=84.79, total=168.78 ms
+Engine 51: true=114.0, pred=118.99, total=169.82 ms
+Engine 52: true=29.0, pred=33.53, total=169.81 ms
+Engine 53: true=26.0, pred=28.63, total=169.86 ms
+Engine 54: true=97.0, pred=119.21, total=169.74 ms
+Engine 55: true=137.0, pred=124.66, total=168.80 ms
+Engine 56: true=15.0, pred=17.02, total=168.81 ms
+Engine 57: true=103.0, pred=99.20, total=168.80 ms
+Engine 58: true=37.0, pred=52.98, total=168.78 ms
+Engine 59: true=114.0, pred=112.83, total=168.79 ms
+Engine 60: true=100.0, pred=118.82, total=167.84 ms
+Engine 61: true=21.0, pred=19.88, total=169.81 ms
+Engine 62: true=54.0, pred=39.96, total=167.78 ms
+Engine 63: true=72.0, pred=85.11, total=168.83 ms
+Engine 64: true=28.0, pred=25.34, total=168.84 ms
+Engine 65: true=128.0, pred=123.49, total=168.79 ms
+Engine 66: true=14.0, pred=21.58, total=168.78 ms
+Engine 67: true=77.0, pred=126.73, total=168.83 ms
+Engine 68: true=8.0, pred=13.88, total=168.81 ms
+Engine 69: true=121.0, pred=122.05, total=168.79 ms
+Engine 70: true=94.0, pred=94.35, total=167.81 ms
+Engine 71: true=118.0, pred=110.86, total=167.81 ms
+Engine 72: true=50.0, pred=60.53, total=168.82 ms
+Engine 73: true=131.0, pred=115.44, total=156.23 ms
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/app/src/edge_client.py", line 254, in <module>
+    main()
+    ~~~~^^
+  File "/app/src/edge_client.py", line 209, in main
+    result, bytes_out, bytes_in = send_prediction(
+                                  ~~~~~~~~~~~~~~~^
+        window, connection
+        ^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/app/src/edge_client.py", line 60, in send_prediction
+    response = connection.getresponse()
+  File "/usr/local/lib/python3.13/http/client.py", line 1478, in getresponse
+    response.begin()
+    ~~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/http/client.py", line 343, in begin
+    version, status, reason = self._read_status()
+                              ~~~~~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/http/client.py", line 312, in _read_status
+    raise RemoteDisconnected("Remote end closed connection without"
+                             " response")
+http.client.RemoteDisconnected: Remote end closed connection without response

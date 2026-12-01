@@ -1,0 +1,182 @@
+884196ec307fb0924d6f168bcd2284c697cbd54a6dd1b6ba1872a208e4f6d969
+974c3ce98fa72ee5ad67863feadc3e87cdb66fbddd56a3c64eb9a84858024f05
+c74c20a8afda5685f65a129cb7480f196caff9953d97e6593ee7a6cadcd39663
+cat: /sys/fs/cgroup/cpu.max: No such file or directory
+edge cpu.max= memory.max=1073741824
+cat: /sys/fs/cgroup/cpu.max: No such file or directory
+edge2 cpu.max= memory.max=2147483648
+netem: rtt=50ms bw=unlimited (edges edge edge2: netem delay 25.0ms limit 10000 | cloud: netem delay 25.0ms limit 10000)
+rtt min/avg/max/mdev = 50.118/50.131/50.143/0.010 ms
+rtt min/avg/max/mdev = 50.143/66.850/100.265/23.627 ms
+netem cleared
+== C01 edge rtt=0 bw=none prec=float32 profile=small(edge) reps=1
+netem cleared
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1793228042.163957      17 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1793228042.164159      17 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+I0000 00:00:1793228042.196467      17 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX512_FP16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1793228043.058271      17 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1793228043.058499      17 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+/usr/local/lib/python3.13/site-packages/tensorflow/lite/python/interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in
+    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.
+    See the [migration guide](https://ai.google.dev/edge/litert/migration)
+    for details.
+    
+  warnings.warn(_INTERPRETER_DELETION_WARNING)
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+Engine 1: true=112.0, pred=122.45, total=0.07 ms
+Engine 2: true=98.0, pred=124.49, total=0.07 ms
+Engine 3: true=69.0, pred=53.57, total=0.06 ms
+Engine 4: true=82.0, pred=84.18, total=0.08 ms
+Engine 5: true=91.0, pred=79.08, total=0.06 ms
+Engine 6: true=93.0, pred=115.82, total=0.08 ms
+Engine 7: true=91.0, pred=106.63, total=0.06 ms
+Engine 8: true=95.0, pred=83.16, total=0.06 ms
+Engine 9: true=111.0, pred=125.00, total=0.06 ms
+Engine 10: true=96.0, pred=87.75, total=0.06 ms
+Engine 11: true=97.0, pred=83.16, total=0.06 ms
+Engine 12: true=124.0, pred=106.12, total=0.06 ms
+Engine 13: true=95.0, pred=75.51, total=0.08 ms
+Engine 14: true=107.0, pred=113.26, total=0.06 ms
+Engine 15: true=83.0, pred=93.88, total=0.06 ms
+Engine 16: true=84.0, pred=89.29, total=0.06 ms
+Engine 17: true=50.0, pred=55.10, total=0.06 ms
+Engine 18: true=28.0, pred=27.04, total=0.06 ms
+Engine 19: true=87.0, pred=114.29, total=0.06 ms
+Engine 20: true=16.0, pred=21.43, total=0.06 ms
+Results saved to /app/results/runs.csv
+== C02 edge rtt=0 bw=none prec=float32 profile=medium(edge2) reps=1
+netem cleared
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1793228046.169364      15 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1793228046.169567      15 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+I0000 00:00:1793228046.201144      15 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX512_FP16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1793228047.048280      15 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1793228047.048513      15 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+/usr/local/lib/python3.13/site-packages/tensorflow/lite/python/interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in
+    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.
+    See the [migration guide](https://ai.google.dev/edge/litert/migration)
+    for details.
+    
+  warnings.warn(_INTERPRETER_DELETION_WARNING)
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+Engine 1: true=112.0, pred=122.45, total=0.07 ms
+Engine 2: true=98.0, pred=124.49, total=0.08 ms
+Engine 3: true=69.0, pred=53.57, total=0.07 ms
+Engine 4: true=82.0, pred=84.18, total=0.07 ms
+Engine 5: true=91.0, pred=79.08, total=0.06 ms
+Engine 6: true=93.0, pred=115.82, total=0.06 ms
+Engine 7: true=91.0, pred=106.63, total=0.07 ms
+Engine 8: true=95.0, pred=83.16, total=0.06 ms
+Engine 9: true=111.0, pred=125.00, total=0.07 ms
+Engine 10: true=96.0, pred=87.75, total=0.06 ms
+Engine 11: true=97.0, pred=83.16, total=0.06 ms
+Engine 12: true=124.0, pred=106.12, total=0.06 ms
+Engine 13: true=95.0, pred=75.51, total=0.06 ms
+Engine 14: true=107.0, pred=113.26, total=0.06 ms
+Engine 15: true=83.0, pred=93.88, total=0.06 ms
+Engine 16: true=84.0, pred=89.29, total=0.06 ms
+Engine 17: true=50.0, pred=55.10, total=0.06 ms
+Engine 18: true=28.0, pred=27.04, total=0.06 ms
+Engine 19: true=87.0, pred=114.29, total=0.06 ms
+Engine 20: true=16.0, pred=21.43, total=0.07 ms
+Results saved to /app/results/runs.csv
+== C30 hybrid rtt=50 bw=unlimited prec=float32 profile=small(edge) reps=1
+netem: rtt=50ms bw=unlimited (edges edge edge2: netem delay 25.0ms limit 10000 | cloud: netem delay 25.0ms limit 10000)
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1793228050.503970      34 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1793228050.504163      34 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+I0000 00:00:1793228050.536365      34 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX512_FP16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1793228051.247433      34 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1793228051.247655      34 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+Engine 1: true=112.0, pred=122.58, total=167.78 ms
+Engine 2: true=98.0, pred=125.08, total=168.76 ms
+Engine 3: true=69.0, pred=58.41, total=168.81 ms
+Engine 4: true=82.0, pred=79.90, total=168.75 ms
+Engine 5: true=91.0, pred=83.14, total=167.82 ms
+Engine 6: true=93.0, pred=115.43, total=168.81 ms
+Engine 7: true=91.0, pred=110.31, total=168.79 ms
+Engine 8: true=95.0, pred=78.54, total=167.78 ms
+Engine 9: true=111.0, pred=124.78, total=167.84 ms
+Engine 10: true=96.0, pred=96.07, total=168.90 ms
+Engine 11: true=97.0, pred=86.75, total=168.70 ms
+Engine 12: true=124.0, pred=109.42, total=167.81 ms
+Engine 13: true=95.0, pred=77.55, total=168.83 ms
+Engine 14: true=107.0, pred=116.06, total=167.82 ms
+Engine 15: true=83.0, pred=97.84, total=168.76 ms
+Engine 16: true=84.0, pred=99.19, total=167.77 ms
+Engine 17: true=50.0, pred=54.75, total=171.87 ms
+Engine 18: true=28.0, pred=28.12, total=167.73 ms
+Engine 19: true=87.0, pred=118.52, total=169.86 ms
+Engine 20: true=16.0, pred=23.25, total=167.76 ms
+Results saved to /app/results/runs.csv
+== C09 cloud rtt=50 bw=unlimited prec=float32 profile=small(edge) reps=1
+netem: rtt=50ms bw=unlimited (edges edge edge2: netem delay 25.0ms limit 10000 | cloud: netem delay 25.0ms limit 10000)
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1793228058.617730      48 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1793228058.617935      48 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+I0000 00:00:1793228058.650664      48 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX512_FP16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1793228059.358825      48 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1793228059.359062      48 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+Engine 1: true=112.0, pred=122.58, total=169.75 ms
+Engine 2: true=98.0, pred=125.08, total=170.78 ms
+Engine 3: true=69.0, pred=58.41, total=168.75 ms
+Engine 4: true=82.0, pred=79.90, total=168.84 ms
+Engine 5: true=91.0, pred=83.14, total=170.79 ms
+Engine 6: true=93.0, pred=115.43, total=169.80 ms
+Engine 7: true=91.0, pred=110.31, total=169.80 ms
+Engine 8: true=95.0, pred=78.54, total=168.81 ms
+Engine 9: true=111.0, pred=124.78, total=168.79 ms
+Engine 10: true=96.0, pred=96.07, total=169.80 ms
+Engine 11: true=97.0, pred=86.75, total=168.80 ms
+Engine 12: true=124.0, pred=109.42, total=169.86 ms
+Engine 13: true=95.0, pred=77.55, total=168.75 ms
+Engine 14: true=107.0, pred=116.06, total=170.79 ms
+Engine 15: true=83.0, pred=97.84, total=167.85 ms
+Engine 16: true=84.0, pred=99.19, total=168.77 ms
+Engine 17: true=50.0, pred=54.75, total=168.80 ms
+Engine 18: true=28.0, pred=28.12, total=168.85 ms
+Engine 19: true=87.0, pred=118.52, total=168.80 ms
+Engine 20: true=16.0, pred=23.25, total=168.78 ms
+Results saved to /app/results/runs.csv
+== C60 hybrid rtt=50 bw=unlimited prec=float32 profile=medium(edge2) reps=1
+netem: rtt=50ms bw=unlimited (edges edge edge2: netem delay 25.0ms limit 10000 | cloud: netem delay 25.0ms limit 10000)
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1793228066.710024      39 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1793228066.710220      39 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+I0000 00:00:1793228066.742926      39 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX512_FP16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1793228067.455128      39 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1793228067.455345      39 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+Engine 1: true=112.0, pred=122.58, total=168.78 ms
+Engine 2: true=98.0, pred=125.08, total=168.77 ms
+Engine 3: true=69.0, pred=58.41, total=168.74 ms
+Engine 4: true=82.0, pred=79.90, total=169.81 ms
+Engine 5: true=91.0, pred=83.14, total=168.81 ms
+Engine 6: true=93.0, pred=115.43, total=168.81 ms
+Engine 7: true=91.0, pred=110.31, total=169.83 ms
+Engine 8: true=95.0, pred=78.54, total=169.77 ms
+Engine 9: true=111.0, pred=124.78, total=168.84 ms
+Engine 10: true=96.0, pred=96.07, total=168.80 ms
+Engine 11: true=97.0, pred=86.75, total=169.79 ms
+Engine 12: true=124.0, pred=109.42, total=167.79 ms
+Engine 13: true=95.0, pred=77.55, total=171.82 ms
+Engine 14: true=107.0, pred=116.06, total=167.83 ms
+Engine 15: true=83.0, pred=97.84, total=167.81 ms
+Engine 16: true=84.0, pred=99.19, total=168.76 ms
+Engine 17: true=50.0, pred=54.75, total=167.86 ms
+Engine 18: true=28.0, pred=28.12, total=168.79 ms
+Engine 19: true=87.0, pred=118.52, total=168.77 ms
+Engine 20: true=16.0, pred=23.25, total=167.84 ms
+Results saved to /app/results/runs.csv
+netem cleared
+sweep 20261028T225400Z_pilot2 complete. Commit: results/runs.csv results/rep_probe.csv results/meta_20261028T225400Z_pilot2.txt results/netem_log_20261028T225400Z_pilot2.txt ; then git tag

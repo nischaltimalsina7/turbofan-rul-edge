@@ -1,0 +1,6 @@
+== edge
+qdisc netem 8073: root refcnt 33 limit 10000 delay 100ms rate 10Mbit seed 16716873176792144726
+== edge2
+qdisc netem 8074: root refcnt 33 limit 10000 delay 100ms rate 10Mbit seed 7609296233949221896
+== cloud
+qdisc netem 8075: root refcnt 33 limit 10000 delay 100ms seed 10582608341614068261

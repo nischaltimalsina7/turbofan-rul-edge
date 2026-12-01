@@ -1,0 +1,6 @@
+== edge
+qdisc netem 802e: root refcnt 33 limit 10000 delay 25ms rate 1Mbit seed 6054867537049380180
+== edge2
+qdisc netem 802f: root refcnt 33 limit 10000 delay 25ms rate 1Mbit seed 15201576854766970815
+== cloud
+qdisc netem 8030: root refcnt 33 limit 10000 delay 25ms seed 3973358134907658951

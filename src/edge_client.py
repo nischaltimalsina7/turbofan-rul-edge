@@ -124,6 +124,7 @@ def main():
     parser.add_argument("--rep", type=int, required=True)
     parser.add_argument("--run-id", required=True)
     parser.add_argument("--limit", type=int, default=None)
+    parser.add_argument("--start-engine", type=int, default=1)
 
     args = parser.parse_args()
 
@@ -150,6 +151,7 @@ def main():
         atexit.register(connection.close)
 
     engines = load_engines(args.limit)
+    engines = [e for e in engines if e[0] >= args.start_engine]
     spec = load_spec()
 
     results_path = Path("/app/results/runs.csv")

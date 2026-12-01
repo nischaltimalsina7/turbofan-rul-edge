@@ -1,0 +1,17 @@
+== C09 cloud rtt=50 bw=unlimited prec=float32 profile=small(edge) reps=1
++ /home/ntima/projects/turbofan-rul-edge/net/netem.sh 50 unlimited
++ /home/ntima/projects/turbofan-rul-edge/src/rep_probe.sh start C09 cloud 50 unlimited float32 small edge 0
++ podman exec -e RUN_ID=20261027T234756Z_pilot edge python -m src.edge_client --config cloud --rtt-ms 50 --bw unlimited --precision float32 --edge-profile small --rep 0 --run-id 20261027T234756Z_pilot --limit 20
++ /home/ntima/projects/turbofan-rul-edge/src/rep_probe.sh end C09 cloud 50 unlimited float32 small edge 0
+== C03 cloud rtt=0 bw=unlimited prec=float32 profile=small(edge) reps=1
++ /home/ntima/projects/turbofan-rul-edge/net/netem.sh 0 unlimited
++ /home/ntima/projects/turbofan-rul-edge/src/rep_probe.sh start C03 cloud 0 unlimited float32 small edge 0
++ podman exec -e RUN_ID=20261027T234756Z_pilot edge python -m src.edge_client --config cloud --rtt-ms 0 --bw unlimited --precision float32 --edge-profile small --rep 0 --run-id 20261027T234756Z_pilot --limit 20
++ /home/ntima/projects/turbofan-rul-edge/src/rep_probe.sh end C03 cloud 0 unlimited float32 small edge 0
+== C15 cloud rtt=200 bw=unlimited prec=float32 profile=small(edge) reps=1
++ /home/ntima/projects/turbofan-rul-edge/net/netem.sh 200 unlimited
++ /home/ntima/projects/turbofan-rul-edge/src/rep_probe.sh start C15 cloud 200 unlimited float32 small edge 0
++ podman exec -e RUN_ID=20261027T234756Z_pilot edge python -m src.edge_client --config cloud --rtt-ms 200 --bw unlimited --precision float32 --edge-profile small --rep 0 --run-id 20261027T234756Z_pilot --limit 20
++ /home/ntima/projects/turbofan-rul-edge/src/rep_probe.sh end C15 cloud 200 unlimited float32 small edge 0
++ /home/ntima/projects/turbofan-rul-edge/net/netem.sh clear
+sweep 20261027T234756Z_pilot complete. Commit: results/runs.csv results/rep_probe.csv results/meta_20261027T234756Z_pilot.txt results/netem_log_20261027T234756Z_pilot.txt ; then git tag

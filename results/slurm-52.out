@@ -1,0 +1,12 @@
+e311c553b03b24356aaaf45b33afd7cd1a0c9f199e69b4fdbf84c27e7bcb28bc
+b389b5c619b5d9dfb8f3f6251d54607f65d7a60aed064e456e07e56b2fc263ca
+424a69df6d0ae764d1f13c47535a2689460eedd4866f8deb7d0acfc10fb1e2ac
+cat: /sys/fs/cgroup/cpu.max: No such file or directory
+edge cpu.max= memory.max=1073741824
+cat: /sys/fs/cgroup/cpu.max: No such file or directory
+edge2 cpu.max= memory.max=2147483648
+netem: rtt=50ms bw=unlimited (edges edge edge2: netem delay 25.0ms limit 10000 | cloud: netem delay 25.0ms limit 10000)
+rtt min/avg/max/mdev = 50.121/50.132/50.143/0.009 ms
+rtt min/avg/max/mdev = 50.123/66.842/100.271/23.637 ms
+netem cleared
+mode must be pilot|pilot2|full

@@ -1,0 +1,15 @@
+b08fe69e38af52fd0b4a11034dd43b48e1d0797df2d5f171d7bda09aece632b2
+da89737dac71db7ab8df4f85e38e756ac94579df802732fa4f3e343cec8e2114
+b290dfd07bd6a643b86ce8857b5253f136378faf4d0914ebe6ad90d35faff32c
+cat: /sys/fs/cgroup/cpu.max: No such file or directory
+edge cpu.max= memory.max=1073741824
+cat: /sys/fs/cgroup/cpu.max: No such file or directory
+edge2 cpu.max= memory.max=2147483648
+netem: rtt=50ms bw=unlimited (edges edge edge2: netem delay 25.0ms limit 10000 | cloud: netem delay 25.0ms limit 10000)
+rtt min/avg/max/mdev = 50.130/50.133/50.137/0.003 ms
+rtt min/avg/max/mdev = 50.131/66.830/100.218/23.608 ms
+netem cleared
+src/run_sweep.sh: line 48: EDGE: unbound variable
+== C09 cloud rtt=50 bw=unlimited prec=float32 profile=small(edge) reps=1
+netem: rtt=50ms bw=unlimited (edges edge edge2: netem delay 25.0ms limit 10000 | cloud: netem delay 25.0ms limit 10000)
+src/run_sweep.sh: line 22: /home/ntima/projects/turbofan-rul-edge/src/rep_probe.sh: Permission denied

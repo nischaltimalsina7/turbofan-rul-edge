@@ -1,0 +1,14 @@
+run_id=20261028T224959Z_pilot
+mode=pilot
+host=dripek-Precision-7960-Tower
+table_sha256=6d67f02443037829
+git_commit=6fab8ce4c2f557030d923888689993f8596b0646
+git_dirty=17
+podman=podman version 3.4.4
+image=
+slurm_job=48 cpus=8 mem=16384
+load_at_start=0.33 0.08 0.02
+edge_cpu_max=n/a
+edge_mem_max=1073741824
+edge2_cpu_max=n/a
+edge2_mem_max=2147483648

@@ -1,0 +1,82 @@
+aede520b60a7b51d203857818587dd5683fe4eafa28c500fafccffebf7683c10
+eb0540412c76e04b22171998500118cf49ab19200ad1b6c5bfb182ece009ce0d
+236eebddbe7632f978471ff6a125f1d7e90ebd5a7af71dc4e650792cbec6ed3f
+cat: /sys/fs/cgroup/cpu.max: No such file or directory
+edge cpu.max= memory.max=1073741824
+cat: /sys/fs/cgroup/cpu.max: No such file or directory
+edge2 cpu.max= memory.max=2147483648
+netem: rtt=50ms bw=unlimited (edges edge edge2: netem delay 25.0ms limit 10000 | cloud: netem delay 25.0ms limit 10000)
+rtt min/avg/max/mdev = 50.105/50.124/50.155/0.021 ms
+rtt min/avg/max/mdev = 50.138/66.849/100.256/23.621 ms
+netem cleared
+== C09 cloud rtt=50 bw=unlimited prec=float32 profile=small(edge) reps=1
+netem: rtt=50ms bw=unlimited (edges edge edge2: netem delay 25.0ms limit 10000 | cloud: netem delay 25.0ms limit 10000)
+Engine 1: true=112.0, pred=122.58, total=157.95 ms
+Engine 2: true=98.0, pred=125.08, total=157.60 ms
+Engine 3: true=69.0, pred=58.41, total=156.83 ms
+Engine 4: true=82.0, pred=79.90, total=157.82 ms
+Engine 5: true=91.0, pred=83.14, total=156.34 ms
+Engine 6: true=93.0, pred=115.43, total=158.51 ms
+Engine 7: true=91.0, pred=110.31, total=158.46 ms
+Engine 8: true=95.0, pred=78.54, total=160.76 ms
+Engine 9: true=111.0, pred=124.78, total=157.26 ms
+Engine 10: true=96.0, pred=96.07, total=157.50 ms
+Engine 11: true=97.0, pred=86.75, total=156.76 ms
+Engine 12: true=124.0, pred=109.42, total=158.70 ms
+Engine 13: true=95.0, pred=77.55, total=160.37 ms
+Engine 14: true=107.0, pred=116.06, total=157.19 ms
+Engine 15: true=83.0, pred=97.84, total=157.73 ms
+Engine 16: true=84.0, pred=99.19, total=157.46 ms
+Engine 17: true=50.0, pred=54.75, total=157.15 ms
+Engine 18: true=28.0, pred=28.12, total=156.49 ms
+Engine 19: true=87.0, pred=118.52, total=157.46 ms
+Engine 20: true=16.0, pred=23.25, total=157.37 ms
+Results saved to /app/results/runs.csv
+== C03 cloud rtt=0 bw=unlimited prec=float32 profile=small(edge) reps=1
+netem cleared
+Engine 1: true=112.0, pred=122.58, total=28.13 ms
+Engine 2: true=98.0, pred=125.08, total=30.05 ms
+Engine 3: true=69.0, pred=58.41, total=29.17 ms
+Engine 4: true=82.0, pred=79.90, total=30.46 ms
+Engine 5: true=91.0, pred=83.14, total=30.75 ms
+Engine 6: true=93.0, pred=115.43, total=31.81 ms
+Engine 7: true=91.0, pred=110.31, total=30.17 ms
+Engine 8: true=95.0, pred=78.54, total=30.49 ms
+Engine 9: true=111.0, pred=124.78, total=31.13 ms
+Engine 10: true=96.0, pred=96.07, total=29.98 ms
+Engine 11: true=97.0, pred=86.75, total=30.23 ms
+Engine 12: true=124.0, pred=109.42, total=31.53 ms
+Engine 13: true=95.0, pred=77.55, total=31.38 ms
+Engine 14: true=107.0, pred=116.06, total=31.31 ms
+Engine 15: true=83.0, pred=97.84, total=31.90 ms
+Engine 16: true=84.0, pred=99.19, total=31.01 ms
+Engine 17: true=50.0, pred=54.75, total=30.24 ms
+Engine 18: true=28.0, pred=28.12, total=30.76 ms
+Engine 19: true=87.0, pred=118.52, total=26.40 ms
+Engine 20: true=16.0, pred=23.25, total=26.71 ms
+Results saved to /app/results/runs.csv
+== C15 cloud rtt=200 bw=unlimited prec=float32 profile=small(edge) reps=1
+netem: rtt=200ms bw=unlimited (edges edge edge2: netem delay 100.0ms limit 10000 | cloud: netem delay 100.0ms limit 10000)
+Engine 1: true=112.0, pred=122.58, total=534.17 ms
+Engine 2: true=98.0, pred=125.08, total=534.79 ms
+Engine 3: true=69.0, pred=58.41, total=531.34 ms
+Engine 4: true=82.0, pred=79.90, total=532.97 ms
+Engine 5: true=91.0, pred=83.14, total=534.33 ms
+Engine 6: true=93.0, pred=115.43, total=531.85 ms
+Engine 7: true=91.0, pred=110.31, total=534.07 ms
+Engine 8: true=95.0, pred=78.54, total=534.84 ms
+Engine 9: true=111.0, pred=124.78, total=533.95 ms
+Engine 10: true=96.0, pred=96.07, total=533.50 ms
+Engine 11: true=97.0, pred=86.75, total=532.65 ms
+Engine 12: true=124.0, pred=109.42, total=538.08 ms
+Engine 13: true=95.0, pred=77.55, total=532.35 ms
+Engine 14: true=107.0, pred=116.06, total=540.83 ms
+Engine 15: true=83.0, pred=97.84, total=536.81 ms
+Engine 16: true=84.0, pred=99.19, total=536.35 ms
+Engine 17: true=50.0, pred=54.75, total=539.27 ms
+Engine 18: true=28.0, pred=28.12, total=536.31 ms
+Engine 19: true=87.0, pred=118.52, total=537.76 ms
+Engine 20: true=16.0, pred=23.25, total=543.74 ms
+Results saved to /app/results/runs.csv
+netem cleared
+sweep 20261028T225105Z_pilot complete. Commit: results/runs.csv results/rep_probe.csv results/meta_20261028T225105Z_pilot.txt results/netem_log_20261028T225105Z_pilot.txt ; then git tag

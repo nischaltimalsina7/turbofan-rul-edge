@@ -1,0 +1,54 @@
+== edge
+qdisc netem 8067: root refcnt 33 limit 10000 delay 25ms rate 1Mbit seed 17752529418998026329
+== edge2
+qdisc netem 8068: root refcnt 33 limit 10000 delay 25ms rate 1Mbit seed 1683029095154947611
+== cloud
+qdisc netem 8069: root refcnt 33 limit 10000 delay 25ms seed 12437371517437157639
+== edge
+qdisc netem 8067: root refcnt 33 limit 10000 delay 50ms rate 1Mbit seed 17752529418998026329
+== edge2
+qdisc netem 8068: root refcnt 33 limit 10000 delay 50ms rate 1Mbit seed 1683029095154947611
+== cloud
+qdisc netem 8069: root refcnt 33 limit 10000 delay 50ms seed 12437371517437157639
+== edge
+qdisc noqueue 0: root refcnt 2 
+== edge2
+qdisc noqueue 0: root refcnt 2 
+== cloud
+qdisc noqueue 0: root refcnt 2 
+== edge
+qdisc netem 806a: root refcnt 33 limit 10000 delay 100ms rate 10Mbit seed 15089298345678924148
+== edge2
+qdisc netem 806b: root refcnt 33 limit 10000 delay 100ms rate 10Mbit seed 7959798666225590744
+== cloud
+qdisc netem 806c: root refcnt 33 limit 10000 delay 100ms seed 16983732901052602152
+== edge
+qdisc noqueue 0: root refcnt 2 
+== edge2
+qdisc noqueue 0: root refcnt 2 
+== cloud
+qdisc noqueue 0: root refcnt 2 
+== edge
+qdisc netem 806d: root refcnt 33 limit 10000 delay 10ms rate 10Mbit seed 9195160103256367218
+== edge2
+qdisc netem 806e: root refcnt 33 limit 10000 delay 10ms rate 10Mbit seed 2993159924271451540
+== cloud
+qdisc netem 806f: root refcnt 33 limit 10000 delay 10ms seed 2521301624558941196
+== edge
+qdisc netem 806d: root refcnt 33 limit 10000 delay 50ms rate 10Mbit seed 9195160103256367218
+== edge2
+qdisc netem 806e: root refcnt 33 limit 10000 delay 50ms rate 10Mbit seed 2993159924271451540
+== cloud
+qdisc netem 806f: root refcnt 33 limit 10000 delay 50ms seed 2521301624558941196
+== edge
+qdisc netem 806d: root refcnt 33 limit 10000 delay 50ms rate 10Mbit seed 9195160103256367218
+== edge2
+qdisc netem 806e: root refcnt 33 limit 10000 delay 50ms rate 10Mbit seed 2993159924271451540
+== cloud
+qdisc netem 806f: root refcnt 33 limit 10000 delay 50ms seed 2521301624558941196
+== edge
+qdisc netem 806d: root refcnt 33 limit 10000 delay 100ms rate 10Mbit seed 9195160103256367218
+== edge2
+qdisc netem 806e: root refcnt 33 limit 10000 delay 100ms rate 10Mbit seed 2993159924271451540
+== cloud
+qdisc netem 806f: root refcnt 33 limit 10000 delay 100ms seed 2521301624558941196
